@@ -27,18 +27,33 @@ void shift_left() {
     (void)shifted;
 }
 
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
 extern "C" int calm_ember();
-extern "C" void mellow_thicket();
-extern "C" void vivid_ember();
-extern "C" void mellow_quartz();
+extern "C" void lunar_compass();
+extern "C" void serene_vale();
+extern "C" void subtle_summit();
 
 int main() {
     xor_checksum();
     triangular_number();
     binomial_small();
     shift_left();
-    mellow_thicket();
-    vivid_ember();
-    mellow_quartz();
+    absolute_diff();
+    sum_evens();
+    lunar_compass();
+    serene_vale();
+    subtle_summit();
     return calm_ember();
 }
